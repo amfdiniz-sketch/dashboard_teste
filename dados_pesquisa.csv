@@ -1,0 +1,81 @@
+id,data,regiao,faixa_etaria,genero,escolaridade,satisfacao_geral,satisfacao_atendimento,satisfacao_infraestrutura,satisfacao_seguranca,satisfacao_informacao,recomendaria,tempo_espera_min,modalidade,voo_internacional,nota_geral
+1,2024-01-05,Sudeste,25-34,Feminino,Superior Completo,4,5,4,5,4,Sim,25,Doméstico,Não,8
+2,2024-01-07,Sul,35-44,Masculino,Pós-graduação,5,5,5,5,5,Sim,15,Doméstico,Não,10
+3,2024-01-08,Nordeste,18-24,Feminino,Ensino Médio,3,3,2,4,3,Não,45,Doméstico,Não,6
+4,2024-01-10,Sudeste,45-54,Masculino,Superior Completo,4,4,4,4,4,Sim,30,Internacional,Sim,8
+5,2024-01-12,Centro-Oeste,25-34,Feminino,Superior Completo,2,2,2,3,2,Não,60,Doméstico,Não,4
+6,2024-01-14,Norte,55-64,Masculino,Ensino Médio,3,4,3,4,3,Sim,20,Doméstico,Não,7
+7,2024-01-15,Sudeste,25-34,Masculino,Pós-graduação,5,5,5,5,5,Sim,10,Internacional,Sim,10
+8,2024-01-17,Sul,18-24,Feminino,Ensino Superior Incompleto,4,4,3,4,4,Sim,35,Doméstico,Não,7
+9,2024-01-19,Nordeste,35-44,Masculino,Superior Completo,3,3,3,3,3,Não,50,Doméstico,Não,6
+10,2024-01-20,Sudeste,45-54,Feminino,Pós-graduação,5,5,4,5,5,Sim,12,Internacional,Sim,9
+11,2024-01-22,Sul,25-34,Masculino,Superior Completo,4,5,4,5,4,Sim,18,Doméstico,Não,8
+12,2024-01-24,Centro-Oeste,35-44,Feminino,Ensino Médio,2,3,2,3,2,Não,55,Doméstico,Não,5
+13,2024-01-25,Norte,55-64,Masculino,Superior Completo,4,4,4,4,4,Sim,22,Doméstico,Não,8
+14,2024-01-27,Sudeste,18-24,Feminino,Ensino Superior Incompleto,3,3,3,3,3,Não,40,Doméstico,Não,6
+15,2024-01-29,Nordeste,25-34,Masculino,Superior Completo,5,5,5,5,5,Sim,8,Internacional,Sim,10
+16,2024-02-02,Sudeste,35-44,Feminino,Pós-graduação,4,4,5,4,4,Sim,20,Doméstico,Não,8
+17,2024-02-04,Sul,45-54,Masculino,Superior Completo,3,4,3,4,3,Sim,35,Doméstico,Não,7
+18,2024-02-06,Nordeste,25-34,Feminino,Ensino Médio,2,2,2,3,2,Não,65,Doméstico,Não,4
+19,2024-02-08,Sudeste,55-64,Masculino,Pós-graduação,5,5,5,5,5,Sim,5,Internacional,Sim,10
+20,2024-02-10,Centro-Oeste,18-24,Feminino,Ensino Superior Incompleto,3,3,3,4,3,Não,42,Doméstico,Não,6
+21,2024-02-12,Norte,35-44,Masculino,Superior Completo,4,4,4,4,4,Sim,28,Doméstico,Não,8
+22,2024-02-14,Sudeste,25-34,Feminino,Pós-graduação,5,5,5,5,5,Sim,10,Internacional,Sim,9
+23,2024-02-16,Sul,45-54,Masculino,Ensino Médio,3,3,2,3,3,Não,50,Doméstico,Não,5
+24,2024-02-18,Nordeste,18-24,Feminino,Superior Completo,4,4,4,4,4,Sim,30,Doméstico,Não,7
+25,2024-02-20,Sudeste,35-44,Masculino,Pós-graduação,4,5,4,5,4,Sim,15,Internacional,Sim,8
+26,2024-02-22,Sul,25-34,Feminino,Superior Completo,3,3,3,3,3,Não,45,Doméstico,Não,6
+27,2024-02-24,Centro-Oeste,55-64,Masculino,Ensino Médio,2,2,2,2,2,Não,70,Doméstico,Não,3
+28,2024-02-26,Norte,45-54,Feminino,Superior Completo,4,4,4,4,4,Sim,25,Doméstico,Não,8
+29,2024-02-28,Sudeste,25-34,Masculino,Pós-graduação,5,5,5,5,5,Sim,8,Internacional,Sim,10
+30,2024-03-01,Nordeste,35-44,Feminino,Ensino Médio,3,3,3,3,3,Não,38,Doméstico,Não,6
+31,2024-03-03,Sudeste,18-24,Masculino,Ensino Superior Incompleto,4,4,3,4,4,Sim,22,Doméstico,Não,7
+32,2024-03-05,Sul,45-54,Feminino,Pós-graduação,5,5,5,5,5,Sim,12,Internacional,Sim,10
+33,2024-03-07,Centro-Oeste,25-34,Masculino,Superior Completo,3,3,3,3,3,Não,48,Doméstico,Não,6
+34,2024-03-09,Norte,35-44,Feminino,Ensino Médio,2,2,2,3,2,Não,60,Doméstico,Não,4
+35,2024-03-11,Sudeste,55-64,Masculino,Pós-graduação,4,5,4,5,4,Sim,18,Internacional,Sim,8
+36,2024-03-13,Sul,25-34,Feminino,Superior Completo,4,4,4,4,4,Sim,26,Doméstico,Não,8
+37,2024-03-15,Nordeste,45-54,Masculino,Ensino Médio,3,3,3,3,3,Não,42,Doméstico,Não,5
+38,2024-03-17,Sudeste,18-24,Feminino,Ensino Superior Incompleto,5,5,4,5,5,Sim,15,Doméstico,Não,9
+39,2024-03-19,Centro-Oeste,35-44,Masculino,Pós-graduação,4,4,4,4,4,Sim,20,Internacional,Sim,8
+40,2024-03-21,Norte,55-64,Feminino,Superior Completo,3,3,3,3,3,Não,35,Doméstico,Não,6
+41,2024-03-23,Sudeste,25-34,Masculino,Pós-graduação,5,5,5,5,5,Sim,7,Internacional,Sim,10
+42,2024-03-25,Sul,35-44,Feminino,Superior Completo,4,4,4,4,4,Sim,24,Doméstico,Não,8
+43,2024-03-27,Nordeste,18-24,Masculino,Ensino Médio,2,3,2,3,2,Não,55,Doméstico,Não,4
+44,2024-03-29,Sudeste,45-54,Feminino,Pós-graduação,5,5,5,5,5,Sim,9,Internacional,Sim,10
+45,2024-04-01,Centro-Oeste,25-34,Masculino,Superior Completo,3,3,3,3,3,Não,44,Doméstico,Não,6
+46,2024-04-03,Norte,35-44,Feminino,Ensino Médio,4,4,3,4,4,Sim,30,Doméstico,Não,7
+47,2024-04-05,Sudeste,55-64,Masculino,Pós-graduação,4,5,4,5,4,Sim,16,Internacional,Sim,8
+48,2024-04-07,Sul,25-34,Feminino,Superior Completo,3,3,3,3,3,Não,40,Doméstico,Não,6
+49,2024-04-09,Nordeste,45-54,Masculino,Ensino Médio,2,2,2,2,2,Não,75,Doméstico,Não,3
+50,2024-04-11,Sudeste,18-24,Feminino,Ensino Superior Incompleto,5,5,5,5,5,Sim,11,Doméstico,Não,9
+51,2024-04-13,Centro-Oeste,35-44,Masculino,Pós-graduação,4,4,4,4,4,Sim,22,Internacional,Sim,8
+52,2024-04-15,Norte,55-64,Feminino,Superior Completo,3,3,3,3,3,Não,38,Doméstico,Não,6
+53,2024-04-17,Sudeste,25-34,Masculino,Superior Completo,5,5,5,5,5,Sim,6,Internacional,Sim,10
+54,2024-04-19,Sul,45-54,Feminino,Pós-graduação,4,4,4,4,4,Sim,28,Doméstico,Não,8
+55,2024-04-21,Nordeste,18-24,Masculino,Ensino Médio,3,3,3,3,3,Não,45,Doméstico,Não,5
+56,2024-04-23,Sudeste,35-44,Feminino,Pós-graduação,5,5,5,5,5,Sim,10,Internacional,Sim,9
+57,2024-04-25,Centro-Oeste,25-34,Masculino,Superior Completo,3,3,3,3,3,Não,50,Doméstico,Não,5
+58,2024-04-27,Norte,45-54,Feminino,Ensino Médio,4,4,4,4,4,Sim,20,Doméstico,Não,7
+59,2024-04-29,Sudeste,55-64,Masculino,Pós-graduação,4,5,4,5,4,Sim,14,Internacional,Sim,8
+60,2024-05-01,Sul,25-34,Feminino,Superior Completo,3,3,3,3,3,Não,42,Doméstico,Não,6
+61,2024-05-03,Nordeste,35-44,Masculino,Ensino Médio,2,2,2,2,2,Não,68,Doméstico,Não,3
+62,2024-05-05,Sudeste,18-24,Feminino,Ensino Superior Incompleto,5,5,4,5,5,Sim,13,Doméstico,Não,9
+63,2024-05-07,Centro-Oeste,45-54,Masculino,Pós-graduação,4,4,4,4,4,Sim,25,Internacional,Sim,8
+64,2024-05-09,Norte,55-64,Feminino,Superior Completo,3,4,3,4,3,Sim,32,Doméstico,Não,7
+65,2024-05-11,Sudeste,25-34,Masculino,Superior Completo,5,5,5,5,5,Sim,7,Internacional,Sim,10
+66,2024-05-13,Sul,35-44,Feminino,Pós-graduação,4,4,4,4,4,Sim,22,Doméstico,Não,8
+67,2024-05-15,Nordeste,18-24,Masculino,Ensino Médio,3,3,3,3,3,Não,46,Doméstico,Não,5
+68,2024-05-17,Sudeste,45-54,Feminino,Pós-graduação,5,5,5,5,5,Sim,9,Internacional,Sim,10
+69,2024-05-19,Centro-Oeste,25-34,Masculino,Superior Completo,3,3,3,3,3,Não,48,Doméstico,Não,6
+70,2024-05-21,Norte,35-44,Feminino,Ensino Médio,4,4,3,4,4,Sim,28,Doméstico,Não,7
+71,2024-05-23,Sudeste,55-64,Masculino,Pós-graduação,4,5,4,5,4,Sim,17,Internacional,Sim,8
+72,2024-05-25,Sul,25-34,Feminino,Superior Completo,3,3,3,3,3,Não,44,Doméstico,Não,6
+73,2024-05-27,Nordeste,45-54,Masculino,Ensino Médio,2,2,2,2,2,Não,72,Doméstico,Não,3
+74,2024-05-29,Sudeste,18-24,Feminino,Ensino Superior Incompleto,5,5,5,5,5,Sim,10,Doméstico,Não,9
+75,2024-06-01,Centro-Oeste,35-44,Masculino,Pós-graduação,4,4,4,4,4,Sim,23,Internacional,Sim,8
+76,2024-06-03,Norte,55-64,Feminino,Superior Completo,3,3,3,3,3,Não,36,Doméstico,Não,6
+77,2024-06-05,Sudeste,25-34,Masculino,Superior Completo,5,5,5,5,5,Sim,6,Internacional,Sim,10
+78,2024-06-07,Sul,45-54,Feminino,Pós-graduação,4,4,4,4,4,Sim,27,Doméstico,Não,8
+79,2024-06-09,Nordeste,18-24,Masculino,Ensino Médio,3,3,3,3,3,Não,47,Doméstico,Não,5
+80,2024-06-11,Sudeste,35-44,Feminino,Pós-graduação,5,5,5,5,5,Sim,11,Internacional,Sim,9
